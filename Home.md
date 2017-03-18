@@ -5,20 +5,20 @@ Each environment profiles is kept separate because the import depends on the app
 
 # Content
 
-1. parametrization
-1. 1. 1. EnvProf JBoss Seam parametrization - v2.1.0.aex
-1. 1. 1. EnvProf JSE org.w3c.dom parametrization.aex
-1. 1. 1. EnvProf SLF4J parametrization - v2.1.0.aex
+## Parametrization
+1. EnvProf JBoss Seam parametrization - v2.1.0.aex
+1. EnvProf JSE org.w3c.dom parametrization.aex
+1. EnvProf SLF4J parametrization - v2.1.0.aex
 
-1. Annotations to ignore
-1. 1. EnvProf Bean Validation (JSR 303) annotations to ignore.aex
-1. 1. EnvProf EasyMock annotations to ignore.aex
-1. 1. EnvProf JAXB annotations to ignore.aex
-1. 1. EnvProf JUnit 4.x annotations to ignore.aex
-1. 1. EnvProf Mockito 1.8.x annotations to ignore.aex
-1. 1. EnvProf PowerMock annotations to ignore.aex
-1. 1. EnvProf TestNG annotations to ignore.aex
-1. 1. EnvProf XStream annotations to ignore.aex
+## Annotations to ignore
+1. EnvProf Bean Validation (JSR 303) annotations to ignore.aex
+1. EnvProf EasyMock annotations to ignore.aex
+1. EnvProf JAXB annotations to ignore.aex
+1. EnvProf JUnit 4.x annotations to ignore.aex
+1. EnvProf Mockito 1.8.x annotations to ignore.aex
+1. EnvProf PowerMock annotations to ignore.aex
+1. EnvProf TestNG annotations to ignore.aex
+1. EnvProf XStream annotations to ignore.aex
 
 # CAST AIP compatibility
 
