@@ -1,0 +1,24 @@
+Welcome to the com.castsoftware.uc.jee.envprofiles wiki!
+# Introduction
+This extension groups several existing environment profiles useful in the context of JEE analysis.
+Each environment profiles is kept separate because the import depends on the application analyzed and on the AIP version used (several of these env profiles have been integrated in standard env profiles: JAXB in 8.2.0, Bean Validation in 8.2.3,...).
+
+#CAST AIP compatibility
+
+All AIP versions AIP 7.0.x to 8.2.x are supported
+
+#Installation instructions
+
+**Import **: Edit Analysis Service, and use tab Environment Profile / Import... to import the .aex file provided here.
+**Add **the needed custom environment profile sat Application level :
+**Edit **Application
+go to **Frameworks panel**
+in **Custom J2EE Environment profiles**, click **Add**..., and select the env profile(s) in the list.
+
+# What results can you expect?
+
+## With env profiles with NoLink parametrization :
+These parametrization rules will prevent External Link engine (grep tool) to draw Use links towards DB objects whose name are found in argument's strings. This will avoid to overcrowd the list of dynamic links the AI admin has to validate in DLM (Dynamic Link Manager).
+
+## With env profiles with annotations to ignore :
+The JEE analysis log will be cleaner : ignored annotations are no longer reported as Warning, thus simplifying the reading.
