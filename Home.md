@@ -3,11 +3,28 @@ Welcome to the com.castsoftware.uc.jee.envprofiles wiki!
 This extension groups several existing environment profiles useful in the context of JEE analysis.
 Each environment profiles is kept separate because the import depends on the application analyzed and on the AIP version used (several of these env profiles have been integrated in standard env profiles: JAXB in 8.2.0, Bean Validation in 8.2.3,...).
 
-#CAST AIP compatibility
+# Content
+
+1. parametrization
+1. 1. 1. EnvProf JBoss Seam parametrization - v2.1.0.aex
+1. 1. 1. EnvProf JSE org.w3c.dom parametrization.aex
+1. 1. 1. EnvProf SLF4J parametrization - v2.1.0.aex
+
+1. Annotations to ignore
+1. 1. EnvProf Bean Validation (JSR 303) annotations to ignore.aex
+1. 1. EnvProf EasyMock annotations to ignore.aex
+1. 1. EnvProf JAXB annotations to ignore.aex
+1. 1. EnvProf JUnit 4.x annotations to ignore.aex
+1. 1. EnvProf Mockito 1.8.x annotations to ignore.aex
+1. 1. EnvProf PowerMock annotations to ignore.aex
+1. 1. EnvProf TestNG annotations to ignore.aex
+1. 1. EnvProf XStream annotations to ignore.aex
+
+# CAST AIP compatibility
 
 All AIP versions AIP 7.0.x to 8.2.x are supported
 
-#Installation instructions
+# Installation instructions
 
 **Import **: Edit Analysis Service, and use tab Environment Profile / Import... to import the .aex file provided here.
 **Add **the needed custom environment profile sat Application level :
