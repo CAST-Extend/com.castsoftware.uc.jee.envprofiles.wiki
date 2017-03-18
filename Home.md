@@ -26,11 +26,11 @@ All AIP versions AIP 7.0.x to 8.2.x are supported
 
 # Installation instructions
 
-**Import **: Edit Analysis Service, and use tab Environment Profile / Import... to import the .aex file provided here.
-**Add **the needed custom environment profile sat Application level :
-**Edit **Application
+**Import ** Edit Analysis Service, and use tab Environment Profile / Import... to import the .aex file provided here.
+**Add ** the needed custom environment profile sat Application level :
+**Edit ** Application
 go to **Frameworks panel**
-in **Custom J2EE Environment profiles**, click **Add**..., and select the env profile(s) in the list.
+in **Custom J2EE Environment profiles** , click **Add...** , and select the env profile(s) in the list.
 
 # What results can you expect?
 
