@@ -20,13 +20,15 @@ Each environment profiles is kept separate because the import depends on the app
 1. EnvProf TestNG annotations to ignore.aex
 1. EnvProf XStream annotations to ignore.aex
 
+Detailed documentation is provided as individual PDF in folder *0. Documentation* 
+
 # CAST AIP compatibility
 
 All AIP versions AIP 7.0.x to 8.2.x are supported
 
 # Installation instructions
 
-**Import** Edit Analysis Service, and use tab Environment Profile / Import... to import the .aex file provided here.
+**Import** Edit Analysis Service, and use *tab Environment Profile / Import...* to import the .aex file(s) provided in folder *9. Env_Prof*.
 
 **Add** the needed custom environment profile(s) at Application level :
 
