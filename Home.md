@@ -20,7 +20,21 @@ Each environment profiles is kept separate because the import depends on the app
 1. EnvProf TestNG annotations to ignore.aex
 1. EnvProf XStream annotations to ignore.aex
 
-Detailed documentation is provided as individual PDF in folder *0. Documentation* 
+Detailed documentation is provided as individual PDF in folder *0. Documentation*
+
+| Env profile name             | classpath | parametrization | annotations | promoted in std AIP env profile since version |
+| ---------------------------- |:---------:|:---------------:|:-----------:| :------------------------------------------|
+| JBoss Seam parametrization      | -      | X               | -           | not planned |
+| JSE org.w3c.dom parametrization | -      | X               | -           | not planned |
+| SLF4J parametrization           | -      | X               | -           | not planned |
+| Bean Validation (JSR 303) annotations to ignore | -  | - | X             | AIP 8.2.3   |
+| EasyMock annotations to ignore                  | -  | - | X             | not planned |
+| JAXB annotations to ignore                      | -  | - | X             | AIP 8.2.0   |
+| JUnit 4.x annotations to ignore                 | -  | - | X             | AIP 8.3.0 (planned)   |
+| Mockito 1.8.x annotations to ignore             | -  | - | X             | not planned |
+| PowerMock annotations to ignore                 | -  | - | X             | not planned |
+| TestNG annotations to ignore                    | -  | - | X             | not planned |
+| XStream annotations to ignore                   | -  | - | X             | not planned |
 
 # CAST AIP compatibility
 
