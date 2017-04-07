@@ -59,5 +59,8 @@ in **Custom J2EE Environment profiles** , click **Add...** , and **select** the 
 ## With env profiles with NoLink parametrization :
 These parametrization rules will prevent External Link engine (grep tool) to draw Use links towards DB objects whose name are found in argument's strings. This will avoid to overcrowd the list of dynamic links the AI admin has to validate in DLM (Dynamic Link Manager).
 
+## With env profiles with useLink parametrization (Spring 3.x add-on for simpleJDBC parametrization):
+These parametrization rules allow correct useLink from Java to the target DB objects for application using Spring simpleJdbcTemplate methods. Note that application can use both JdbcTemplate and simpleJdbcTemplate classes.
+
 ## With env profiles with annotations to ignore :
 The JEE analysis log will be cleaner : ignored annotations are no longer reported as Warning, thus simplifying the reading.
