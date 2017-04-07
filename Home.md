@@ -9,6 +9,7 @@ Each environment profiles is kept separate because the import depends on the app
 1. EnvProf JBoss Seam parametrization - v2.1.0.aex
 1. EnvProf JSE org.w3c.dom parametrization.aex
 1. EnvProf SLF4J parametrization - v2.1.0.aex
+1. EnvProf Spring 3.x add-on for simpleJDBC parametrization.aex
 
 ## Annotations to ignore
 1. EnvProf Bean Validation (JSR 303) annotations to ignore.aex
@@ -27,6 +28,7 @@ Detailed documentation is provided as individual PDF in folder *0. Documentation
 | JBoss Seam parametrization      | -      | X               | -           | not planned |
 | JSE org.w3c.dom parametrization | -      | X               | -           | not planned |
 | SLF4J parametrization           | -      | X               | -           | not planned |
+|EnvProf Spring 3.x add-on for simpleJDBC parametrization| -| X  | -       | **AIP 8.1.2** check for other branches|
 | Bean Validation (JSR 303) annotations to ignore | -  | - | X             | **AIP 8.2.3**   |
 | EasyMock annotations to ignore                  | -  | - | X             | not planned |
 | JAXB annotations to ignore                      | -  | - | X             | **AIP 8.2.0**   |
