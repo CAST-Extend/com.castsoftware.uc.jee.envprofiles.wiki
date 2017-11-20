@@ -32,7 +32,7 @@ Detailed documentation is provided as individual PDF in folder *0. Documentation
 | Bean Validation (JSR 303) annotations to ignore | -  | - | X             | **AIP 8.2.3**   |
 | EasyMock annotations to ignore                  | -  | - | X             | not planned |
 | JAXB annotations to ignore                      | -  | - | X             | **AIP 8.2.0**   |
-| JUnit 4.x annotations to ignore                 | -  | - | X             | **AIP 8.3.0** (planned)   |
+| JUnit 4.x annotations to ignore                 | -  | - | X             | not in AIP 8.3.0, planned after that  |
 | Mockito 1.8.x annotations to ignore             | -  | - | X             | not planned |
 | PowerMock annotations to ignore                 | -  | - | X             | not planned |
 | TestNG annotations to ignore                    | -  | - | X             | not planned |
