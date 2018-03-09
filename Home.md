@@ -25,18 +25,18 @@ Detailed documentation is provided as individual PDF in folder *0. Documentation
 
 | Env. profile name             | classpath | param. | annot. | promoted in std AIP env profile since version |
 | ---------------------------- |:---------:|:---------------:|:-----------:| :------------------------------------------|
-| JBoss Seam parametrization      | -      | X               | -           | not planned |
-| JSE org.w3c.dom parametrization | -      | X               | -           | not planned |
-| SLF4J parametrization           | -      | X               | -           | not planned |
+| JBoss Seam parametrization      | -      | X               | -           | **JEE 1.0.3** |
+| JSE org.w3c.dom parametrization | -      | X               | -           | **JEE 1.0.3** |
+| SLF4J parametrization           | -      | X               | -           | **JEE 1.0.3** |
 |EnvProf Spring 3.x add-on for simpleJDBC parametrization| -| X  | -       | **AIP 8.1.2** check for other branches|
-| Bean Validation (JSR 303) annotations to ignore | -  | - | X             | **AIP 8.2.3**   |
-| EasyMock annotations to ignore                  | -  | - | X             | not planned |
-| JAXB annotations to ignore                      | -  | - | X             | **AIP 8.2.0**   |
-| JUnit 4.x annotations to ignore                 | -  | - | X             | not in AIP 8.3.0, planned after that  |
-| Mockito 1.8.x annotations to ignore             | -  | - | X             | not planned |
-| PowerMock annotations to ignore                 | -  | - | X             | not planned |
-| TestNG annotations to ignore                    | -  | - | X             | not planned |
-| XStream annotations to ignore                   | -  | - | X             | not planned |
+| Bean Validation (JSR 303) annotations to ignore | -  | - | X             | **AIP 8.2.3** |
+| EasyMock annotations to ignore                  | -  | - | X             | **JEE 1.0.3** |
+| JAXB annotations to ignore                      | -  | - | X             | **AIP 8.2.0** |
+| JUnit 4.x annotations to ignore                 | -  | - | X             | **JEE 1.0.2** |
+| Mockito 1.8.x annotations to ignore             | -  | - | X             | **JEE 1.0.3** |
+| PowerMock annotations to ignore                 | -  | - | X             | **JEE 1.0.3** |
+| TestNG annotations to ignore                    | -  | - | X             | **JEE 1.0.3** |
+| XStream annotations to ignore                   | -  | - | X             | **JEE 1.0.3** |
 
 # CAST AIP compatibility
 
