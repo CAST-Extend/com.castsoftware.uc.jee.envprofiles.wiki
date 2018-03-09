@@ -40,7 +40,8 @@ Detailed documentation is provided as individual PDF in folder *0. Documentation
 
 # CAST AIP compatibility
 
-All AIP versions AIP 7.0.x to 8.2.x are supported
+All AIP versions AIP 7.0.x to 8.2.x are supported.
+As depicted in above table, all these Env. profiles have been **promoted** to JEE 1.0.2 or 1.0.3, part of AIp 8.3.x, so this collection of env. profiles becomes totally without purpose starting with **AIP 8.3.1 + JEE 1.0.3**. 
 
 # Installation instructions
 
